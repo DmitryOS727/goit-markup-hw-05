@@ -52,7 +52,7 @@
 }
 
 .nav-link.current::after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   bottom: 0;
